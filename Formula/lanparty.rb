@@ -1,25 +1,25 @@
 class Lanparty < Formula
   desc "LAN communication"
   homepage "https://crates.io/crates/lanparty"
-  version "0.3.3"
+  version "0.3.4"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/0x10sanju/lanparty/releases/download/v0.3.3/lanparty-aarch64-apple-darwin.tar.xz"
-      sha256 "81e4cf0f86300ba8e00a1d0d4f9e3dad41fa03f6891a84bf9d7d30eee5a32bdc"
+      url "https://github.com/0x10sanju/lanparty/releases/download/v0.3.4/lanparty-aarch64-apple-darwin.tar.xz"
+      sha256 "bce64b2343a1f0f6bdd9437d69e5937fe4e8615b97881cdf1d7a5614bf1871d1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/0x10sanju/lanparty/releases/download/v0.3.3/lanparty-x86_64-apple-darwin.tar.xz"
-      sha256 "fbb6d0de0fa6fa7c1676dea534133a808d95d03bb7a729a76582123b46fb7a75"
+      url "https://github.com/0x10sanju/lanparty/releases/download/v0.3.4/lanparty-x86_64-apple-darwin.tar.xz"
+      sha256 "ffb8a8036ab798569909ce37343b5618bea0dc2e3c9baeaca230d95f8f1a85c0"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/0x10sanju/lanparty/releases/download/v0.3.3/lanparty-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "da26cc18e1a9533c1980e37fdd0bdebed9e9667cb17c10f5696ffe468635a374"
+      url "https://github.com/0x10sanju/lanparty/releases/download/v0.3.4/lanparty-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "1c92da4e55550a106f6f658081ada84291b2ca01c383455752faeb5375316800"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/0x10sanju/lanparty/releases/download/v0.3.3/lanparty-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "ae048de69f955cab83f059e0a5d9e8713abc31493917ff1cb9c9a15f85189c9f"
+      url "https://github.com/0x10sanju/lanparty/releases/download/v0.3.4/lanparty-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "cb979ffa211d012ae24c0f8d93c67dc391e0ef69a1b9ad38189ff6e1b56ccd1b"
     end
   end
   license "GPL-3.0"
